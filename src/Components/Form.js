@@ -24,12 +24,14 @@ export default function Form({onAddItems}) {
   return (
     <form className="add-form" onSubmit={handleSubmit}>
       <h3>What do you need for your 😍 Trip?</h3>
+      <div className="inputs">
       <select value={quantity} onChange={NumberQtyChange}>
         {Array.from({length: 20}, (_, key) => key + 1).map((num) => <option value={num} key={num}>{num}</option>)} 
       </select>
       <input type='text' placeholder='Item...' value={description} onChange={descriptionChange}/>
    
       <button className="btn btnStyle">ADD</button>
+      </div>
     </form>
   )
 }
