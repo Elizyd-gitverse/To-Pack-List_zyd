@@ -189,9 +189,12 @@ input[type="checkbox"] {
 
 /* Tablet */
 @media(max-width: 62em) {
+
   html {
   font-size: 44.5%;
-}
+ }
+
+
 }
 
 /* mobile */
@@ -199,12 +202,6 @@ input[type="checkbox"] {
    h3 {
     font-size: 2rem;
    }
-
-   .add-form {
-    padding-left: 2rem;
-    padding-right: 2rem;
-   }
-
    
   select,
   input {
@@ -214,6 +211,20 @@ input[type="checkbox"] {
   .stats {
      font-size: 2rem;
   }
+
+  .add-form {
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    justify-items: center;
+    align-items: center;
+    row-gap: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .list ul {
+  grid-template-columns: repeat(3, 1fr)
+  }
 }
 
 /* small mobile */
@@ -221,8 +232,6 @@ input[type="checkbox"] {
   .add-form {
     display: grid;
     grid-template-rows: repeat(2, 1fr);
-    justify-items: center;
-    row-gap: 1rem;
   }
 
   .childBtn {
@@ -233,4 +242,9 @@ input[type="checkbox"] {
    padding: 0.6rem 1.2rem;
    font-size: 1.6rem;
  }
+
+ 
+.list ul {
+  grid-template-columns: repeat(2, 1fr)
+}
 }
